@@ -20,3 +20,8 @@ Boards should be described as a n x m binary matrix. First, inform <b>n</b> and 
 0000000000<br>
 0000000000<br>
 0000000000<br>
+
+The algorithm returns the first possibility it finds for fitting all pieces. If no possibilities are found, return <b> Impossible </b>.
+
+For the input example in the Input session, the expected output is this:
+![]([[output.png]])
