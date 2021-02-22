@@ -24,3 +24,5 @@ The algorithm returns the first possibility it finds for fitting all pieces. If 
 
 For the input example in the Input session, the expected output is this:<br>
 ![](https://github.com/pisn/Pentaminos/blob/master/images/output.png)
+
+##Output example
