@@ -4,10 +4,10 @@ Boards should be described as a n x m binary matrix. First, inform <b>n</b> and 
 
 ## Input Example
 
-6 10 
-0000000000
-0000000000
-0000000000
-0000000000
-0000000000
-0000000000
+6 10 <br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
