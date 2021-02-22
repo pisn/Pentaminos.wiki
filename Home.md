@@ -22,5 +22,5 @@ Boards should be described as a n x m binary matrix. First, inform <b>n</b> and 
 
 The algorithm returns the first possibility it finds for fitting all pieces. If no possibilities are found, return <b> Impossible </b>.
 
-For the input example in the Input session, the expected output is this:
+For the input example in the Input session, the expected output is this:<br>
 ![](https://github.com/pisn/Pentaminos/blob/master/images/output.png)
