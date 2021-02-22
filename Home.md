@@ -5,3 +5,18 @@ Given a rectangular board format, the program needs to find out if there is a wa
 ![Image containing 12 pieces in the format of capital letters. The letters are: F,I,L,N,P,T,U,V,W,X,Y,Z]([[PentaminosImage.png]])
 
 This is a very naive backtracking algorithm, developed only for computer science algorithms study purpose. It could be more easily written in another language. Nevertheless, C language provides a better understanding of structures internal implementation.
+
+
+The program expects to receive through the standard input the board format. 
+
+Boards should be described as a n x m binary matrix. First, inform <b>n</b> and <b>m</b> dimensions, then the matrix. 0s are translated as "empty space" in the board, while 1s as "occupied spaces", which  are inaccessible for the pieces.
+
+## Input Example
+
+6 10 <br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
+0000000000<br>
