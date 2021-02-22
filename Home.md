@@ -6,7 +6,6 @@ Given a rectangular board format, the program needs to find out if there is a wa
 
 This is a very naive backtracking algorithm, developed only for computer science algorithms study purpose. It could be more easily written in another language. Nevertheless, C language provides a better understanding of structures internal implementation.
 
-
 The program expects to receive through the standard input the board format. 
 
 Boards should be described as a n x m binary matrix. First, inform <b>n</b> and <b>m</b> dimensions, then the matrix. 0s are translated as "empty space" in the board, while 1s as "occupied spaces", which  are inaccessible for the pieces.
@@ -24,4 +23,4 @@ Boards should be described as a n x m binary matrix. First, inform <b>n</b> and 
 The algorithm returns the first possibility it finds for fitting all pieces. If no possibilities are found, return <b> Impossible </b>.
 
 For the input example in the Input session, the expected output is this:
-![](output.png)
+![](https://github.com/pisn/Pentaminos/blob/master/images/output.png)
